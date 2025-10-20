@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Visualizar Problemas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="visualizar">
+  <header class="app-header">
+    <div class="container">
+      <h1>Problemas Cadastrados</h1>
+      <nav class="nav-actions">
+        <a href="index.html" class="btn">Início</a>
+        <a href="cadastro.html" class="btn primary">Novo</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>Lista</h2>
+      <div class="list-toolbar">
+        <input type="search" id="busca" placeholder="Buscar por título ou categoria" />
+      </div>
+      <ul id="lista-problemas" class="list"></ul>
+      <p id="lista-vazia" class="muted" style="display:none">Nenhum problema cadastrado.</p>
+    </section>
+
+    <section class="card" id="detalhes" style="display:none">
+      <h2>Detalhes</h2>
+      <div class="detail-item"><strong>Título:</strong> <span id="det-titulo"></span></div>
+      <div class="detail-item"><strong>Descrição:</strong> <span id="det-descricao"></span></div>
+      <div class="detail-item"><strong>Solução:</strong> <span id="det-solucao"></span></div>
+      <div class="detail-item"><strong>Categoria:</strong> <span id="det-categoria"></span></div>
+      <div class="detail-item"><strong>Data:</strong> <span id="det-data"></span></div>
+      <div class="form-actions">
+        <button class="btn" id="btn-voltar-lista">Voltar</button>
+        <button class="btn danger" id="btn-excluir">Excluir</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="app-footer">
+    <div class="container">
+      <small>© 2025 Problemas & Soluções</small>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

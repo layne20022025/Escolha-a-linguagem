@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cadastrar Problema</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="cadastro">
+  <header class="app-header">
+    <div class="container">
+      <h1>Novo Problema</h1>
+      <nav class="nav-actions">
+        <a href="index.html" class="btn">Início</a>
+        <a href="visualizar.html" class="btn">Ver Problemas</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>Formulário de Cadastro</h2>
+      <form id="form-problema" novalidate>
+        <!-- Campo: Título do problema (obrigatório) -->
+        <div class="form-group">
+          <label for="titulo">Título do problema *</label>
+          <input type="text" id="titulo" name="titulo" placeholder="Ex.: Erro ao salvar relatório" required />
+          <small class="error-text" id="err-titulo"></small>
+        </div>
+
+        <!-- Campo: Descrição detalhada (obrigatório) -->
+        <div class="form-group">
+          <label for="descricao">Descrição *</label>
+          <textarea id="descricao" name="descricao" rows="5" placeholder="Explique o contexto, passos para reproduzir, etc." required></textarea>
+          <small class="error-text" id="err-descricao"></small>
+        </div>
+
+        <!-- Campo: Solução proposta (opcional) -->
+        <div class="form-group">
+          <label for="solucao">Solução proposta</label>
+          <textarea id="solucao" name="solucao" rows="4" placeholder="Como resolveu ou pretende resolver"></textarea>
+        </div>
+
+        <!-- Campo: Categoria (opcional) -->
+        <div class="form-group">
+          <label for="categoria">Categoria</label>
+          <select id="categoria" name="categoria">
+            <option value="">Selecione...</option>
+            <option value="bug">Bug</option>
+            <option value="melhoria">Melhoria</option>
+            <option value="duvida">Dúvida</option>
+          </select>
+        </div>
+
+        <!-- Ações do formulário -->
+        <div class="form-actions">
+          <button type="submit" class="btn primary" id="btn-salvar">Salvar</button>
+          <button type="reset" class="btn" id="btn-limpar">Limpar</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="app-footer">
+    <div class="container">
+      <small>© 2025 Problemas & Soluções</small>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
