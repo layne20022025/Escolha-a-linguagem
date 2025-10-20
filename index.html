@@ -1,111 +1,54 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Linguagens de Programação - Guia Rápido</title>
-    <link rel="stylesheet" href="styles.css"><!--link para o arquivo estilizado do css-->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Problemas & Soluções - App</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
 </head>
-<body>
-    <header>
-        <h1>Linguagens de Programação</h1>
-        <p>Um guia rápido sobre o que cada linguagem pode fazer</p>
+<body data-page="home">
+    <header class="app-header">
+        <div class="container">
+            <h1>Problemas & Soluções</h1>
+            <p>Registre problemas e visualize soluções de forma simples.</p>
+            <nav class="nav-actions">
+                <a href="cadastro.html" class="btn primary" id="btn-ir-cadastro">Cadastrar Problema</a>
+                <a href="visualizar.html" class="btn" id="btn-ir-visualizar">Ver Problemas</a>
+            </nav>
+        </div>
     </header>
 
-    <main>
-        <section class="language-card" id="p5js">
-            <div class="language-header">
-                <h2>p5.js</h2>
-                <span class="tag">Web</span>
-            </div>
-            <div class="language-content">
-                <p>p5.js é uma biblioteca JavaScript focada em tornar a programação criativa e visual mais acessível. É especialmente útil para:</p>
-                <ul>
-                    <li>Criação de gráficos e animações interativas</li>
-                    <li>Desenvolvimento de jogos simples</li>
-                    <li>Visualização de dados</li>
-                    <li>Arte generativa e interativa</li>
-                    <li>Prototipagem rápida de interfaces visuais</li>
-                </ul>
-            </div>
+    <main class="container">
+        <section class="card">
+            <h2>Como apps similares funcionam (Padrões)</h2>
+            <ul class="bullet-list">
+                <li>Cadastro com validação de campos obrigatórios e feedback imediato.</li>
+                <li>Persistência local simples (ex.: localStorage) para protótipos.</li>
+                <li>Lista com busca e filtros; clique para ver detalhes completos.</li>
+                <li>Logs no console para sucesso/erro em ações do usuário.</li>
+            </ul>
         </section>
 
-        <section class="language-card" id="javascript">
-            <div class="language-header">
-                <h2>JavaScript</h2>
-                <span class="tag">Web</span>
-            </div>
-            <div class="language-content">
-                <p>JavaScript é a linguagem principal da web moderna. É versátil e pode ser usada para:</p>
-                <ul>
-                    <li>Desenvolvimento web front-end e back-end (Node.js)</li>
-                    <li>Aplicações web interativas</li>
-                    <li>APIs e serviços web</li>
-                    <li>Aplicativos móveis (React Native)</li>
-                    <li>Automação e scripts</li>
-                </ul>
-            </div>
-        </section>
-
-        <section class="language-card" id="python">
-            <div class="language-header">
-                <h2>Python</h2>
-                <span class="tag">Multi-propósito</span>
-            </div>
-            <div class="language-content">
-                <p>Python é uma linguagem versátil e fácil de aprender, excelente para:</p>
-                <ul>
-                    <li>Análise de dados e ciência de dados</li>
-                    <li>Inteligência artificial e machine learning</li>
-                    <li>Automação e scripts</li>
-                    <li>Desenvolvimento web (Django, Flask)</li>
-                    <li>Processamento de imagens e visão computacional</li>
-                </ul>
-            </div>
-        </section>
-
-        <section class="language-card" id="csharp">
-            <div class="language-header">
-                <h2>C#</h2>
-                <span class="tag">Microsoft</span>
-            </div>
-            <div class="language-content">
-                <p>C# é uma linguagem moderna e poderosa, ideal para:</p>
-                <ul>
-                    <li>Desenvolvimento de jogos (Unity)</li>
-                    <li>Aplicações desktop Windows</li>
-                    <li>Aplicações web (ASP.NET)</li>
-                    <li>Desenvolvimento mobile (Xamarin)</li>
-                    <li>Software empresarial</li>
-                </ul>
-            </div>
-        </section>
-
-        <section class="language-card" id="java">
-            <div class="language-header">
-                <h2>Java</h2>
-                <span class="tag">Enterprise</span>
-            </div>
-            <div class="language-content">
-                <p>Java é uma linguagem robusta e amplamente utilizada em:</p>
-                <ul>
-                    <li>Aplicações empresariais</li>
-                    <li>Desenvolvimento Android</li>
-                    <li>Sistemas bancários e financeiros</li>
-                    <li>Aplicações web (Spring)</li>
-                    <li>Big Data (Hadoop)</li>
-                </ul>
-            </div>
+        <section class="card">
+            <h2>Algoritmo de interação</h2>
+            <ol class="ordered-list">
+                <li>Usuário acessa a tela inicial e escolhe cadastrar ou visualizar.</li>
+                <li>No cadastro, preenche campos obrigatórios e salva.</li>
+                <li>O app valida, salva no armazenamento local e registra logs.</li>
+                <li>Na visualização, o app lista os registros e abre detalhes.</li>
+            </ol>
         </section>
     </main>
 
-    <footer>
-        <p>© 2024 Guia de Linguagens de Programação</p>
+    <footer class="app-footer">
+        <div class="container">
+            <small>© 2025 Problemas & Soluções</small>
+        </div>
     </footer>
 
     <script src="script.js"></script>
 </body>
-</html> 
+</html>
